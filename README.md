@@ -41,6 +41,15 @@ Vendor security reviews are slow and easy to fool. A certificate on file is take
 - **Reporting:** a PDF report with all required sections, a CSV export of control results, and an audit log of uploads, assessments, findings and approvals.
 - **Control library:** 32 controls across ISO/IEC 27001:2022, NIST CSF 2.0, SOC 2 TSC, GDPR and India's DPDP Act 2023, with framework mappings listed only where there is a real topical overlap.
 
+##Tool Screenshots
+<img width="1866" height="892" alt="1" src="https://github.com/user-attachments/assets/a3ed9314-0c8f-4197-a6df-c57967946f75" />
+<img width="1886" height="827" alt="2" src="https://github.com/user-attachments/assets/85f56999-8d94-4e2c-aced-cbd46ef95340" />
+<img width="1862" height="847" alt="3" src="https://github.com/user-attachments/assets/0b800642-c971-476a-9f85-b9bd65a77840" />
+<img width="1876" height="837" alt="4" src="https://github.com/user-attachments/assets/c16d15db-440f-4519-87bd-7306d5300728" />
+<img width="1840" height="815" alt="5" src="https://github.com/user-attachments/assets/fcff1c25-b6a8-460b-8dc7-98fff3bfe0e4" />
+<img width="1840" height="792" alt="6" src="https://github.com/user-attachments/assets/68cffc30-bc5a-4451-b36a-89467d7f151b" />
+<img width="1856" height="860" alt="7" src="https://github.com/user-attachments/assets/5b2c9db5-7942-45fb-94bb-1aee5bd10766" />
+
 ## Architecture diagram
 
 ```mermaid
