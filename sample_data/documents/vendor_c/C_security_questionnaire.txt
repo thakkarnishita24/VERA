@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Vendor Security Questionnaire - Ledgerpay (Synthetic, self-declared)
+
+Q1 Authentication: Multi-factor authentication is enforced for all administrator accounts.
+
+Q2 Encryption: All cardholder data is encrypted at rest with AES-256.
+
+Q3 Incident response: Customers are notified of incidents within 24 hours.

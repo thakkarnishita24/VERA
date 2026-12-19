@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Business Continuity Policy - Lumen HR (Synthetic)
+
+Effective date: 2025-06-01
+
+Valid until: 2026-06-30
+
+Section 1 Recovery objectives: RTO 8 hours and RPO 4 hours.

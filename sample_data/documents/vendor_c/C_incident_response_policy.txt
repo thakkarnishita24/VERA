@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Incident Response Policy - Ledgerpay (Synthetic)
+
+Effective date: 2026-03-20
+
+Section 1 Notification: Customer breach notification within 72 hours of confirmation.
+
+Section 2 Testing: The incident response plan is tested annually.

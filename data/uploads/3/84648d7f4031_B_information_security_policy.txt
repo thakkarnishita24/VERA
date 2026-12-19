@@ -1,0 +1,11 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Information Security Policy - Lumen HR (Synthetic)
+
+Effective date: 2026-02-01
+
+Section 1 Logging: Audit logs are retained for 365 days.
+
+Section 2 Cryptography: Customer payroll data is encrypted at rest with AES-256 and in transit with TLS 1.2.
+
+Section 3 Training: Security awareness training is mandatory and tracked.

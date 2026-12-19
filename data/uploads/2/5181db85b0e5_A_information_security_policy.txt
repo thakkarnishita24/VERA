@@ -1,0 +1,15 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Information Security Policy - Northwind Cloud Hosting (Synthetic)
+
+Effective date: 2026-04-01
+
+Approved by: Chief Information Security Officer (synthetic)
+
+Section 1 Purpose: This policy defines the security requirements for the hosting platform.
+
+Section 2 Cryptography: Data at rest is encrypted using AES-256 on all managed storage. Data in transit is protected by TLS 1.2 or higher.
+
+Section 3 Logging: Audit logs are retained for 365 days in a tamper-resistant store.
+
+Section 4 Training: All staff complete security awareness training annually.

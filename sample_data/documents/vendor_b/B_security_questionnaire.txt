@@ -1,0 +1,11 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Vendor Security Questionnaire - Lumen HR (Synthetic, self-declared)
+
+Q1 Authentication: Multi-factor authentication is enforced for all privileged accounts.
+
+Q2 Logging: Logs are retained for 90 days.
+
+Q3 Incident response: We maintain an incident response procedure and notify customers of confirmed breaches within 72 hours.
+
+Q4 Sub-processors: Our sub-processor list is complete and current.

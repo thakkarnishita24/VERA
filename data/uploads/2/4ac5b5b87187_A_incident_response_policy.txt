@@ -1,0 +1,11 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Incident Response Policy - Northwind (Synthetic)
+
+Effective date: 2026-03-01
+
+Section 1 Scope: Covers all production hosting environments.
+
+Section 2 Notification: Customers are notified of a confirmed personal data breach within 48 hours.
+
+Section 3 Testing: The incident response plan is tested through an annual tabletop exercise.

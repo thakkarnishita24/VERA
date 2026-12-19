@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Business Continuity Policy - Northwind (Synthetic)
+
+Effective date: 2026-01-15
+
+Section 1 Recovery objectives: RTO 4 hours and RPO 1 hour for tier-1 services.
+
+Section 2 Testing: The disaster recovery failover test was completed 2026-09-20 with recorded results.

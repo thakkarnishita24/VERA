@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Information Security Policy - Ledgerpay (Synthetic)
+
+Effective date: 2026-03-15
+
+Section 1 Cryptography: Data at rest encryption is optional for legacy archive storage.
+
+Section 2 Logging: Audit logs are retained for 365 days.

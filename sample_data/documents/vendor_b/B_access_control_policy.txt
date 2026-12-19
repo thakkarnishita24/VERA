@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Access Control Policy - Lumen HR (Synthetic)
+
+Effective date: 2026-04-10
+
+Section 1 Authentication: Multi-factor authentication applies to remote access only.
+
+Section 2 Access reviews: User access rights are reviewed each quarter.

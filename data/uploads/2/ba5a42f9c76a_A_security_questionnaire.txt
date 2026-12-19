@@ -1,0 +1,11 @@
+SYNTHETIC SAMPLE - FICTIONAL CONTENT - NOT A REAL DOCUMENT OR ATTESTATION
+
+Vendor Security Questionnaire - Northwind (Synthetic, self-declared)
+
+Q1 Authentication: Multi-factor authentication is enforced for all privileged accounts across all environments.
+
+Q2 Encryption: All customer data is encrypted at rest using AES-256 across all storage.
+
+Q3 Logging: Log records are retained for 365 days.
+
+Q4 Monitoring: A security monitoring service reviews alerts continuously.
