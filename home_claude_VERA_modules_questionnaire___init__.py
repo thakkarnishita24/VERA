@@ -1,1 +1,0 @@
-"""Intelligent vendor questionnaire generation."""
