@@ -1,1 +1,0 @@
-"""Cross-document contradiction detection."""
